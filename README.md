@@ -110,7 +110,7 @@ x86_64-w64-mingw32-gcc src/*.c -o deadweight.exe \
 
 ---
 
-## 📝 Lekcje z praktyki (Lessons Learned)
+## Lekcje z praktyki
 
 Pierwotna wersja narzędzia w trybie czyszczenia usuwała również pliki `.inf` oraz sterowniki z katalogu `DriverStore`. W założeniu miało to być bezkompromisowe usuwanie śladów infekcji, w praktyce doprowadziło do uszkodzenia struktury systemu (próba uruchomienia drugiego systemu z konfiguracji dual-boot po użyciu `--nuke` uniemożliwiła późniejszy start Windowsa).
 
@@ -120,7 +120,7 @@ Wycofano ten mechanizm w nowej wersji narzędzia. `DEADWEIGHT` celuje precyzyjni
 
 ---
 
-## Roadmap
+## Roadmapa
 
 - [x] Refaktoryzacja kodu do architektury modułowej
 - [x] Weryfikacja procesów po parze nazwa + ścieżka (Anti-Masquerading)
